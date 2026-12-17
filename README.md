@@ -1,26 +1,91 @@
-<h1 align="center">Hi 👋, I'm Utkarsh Singh</h1>
-<h3 align="center">A passionate software developer from India</h3>
+# 👋 Hi, I'm Utkarsh Singh
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=synghutkarsh19&label=Profile%20views&color=0e75b6&style=flat" alt="synghutkarsh19" /> </p>
+### Software Developer | Full-Stack Development | DevOps | Exploring AI
 
-- 🔭 I’m currently working on **MERN Stack Chat Application**
+I'm a software developer from India with a Bachelor's degree in Computer Science and Engineering from VIT Bhopal University (2024).
 
-- 🌱 I’m currently learning **MERN Stack**
+I enjoy building scalable applications, automating development workflows, and exploring how AI can solve real-world problems. My interests span full-stack development, backend engineering, cloud-native technologies, DevOps, and AI-powered products.
 
-- 💬 Ask me about **react**
+- 🔭 **Currently building:** [Recall](https://github.com/Synghutkarsh19/recall) — an AI-powered knowledge organizer that transforms Instagram Reels into structured, searchable knowledge.
+- 🌱 **Currently exploring:** AI-powered applications, backend engineering, cloud-native technologies, and system design.
+- 💻 **Experienced with:** Java, JavaScript, React, Node.js, Spring Boot, CI/CD, Kubernetes, and cloud technologies.
+- ⚙️ **Interested in:** Scalable systems, automation, distributed applications, and developer productivity.
+- 💬 **Ask me about:** React, Java, JavaScript, Node.js, Spring Boot, Kubernetes, and CI/CD.
+- 📫 **Reach me at:** [singhutkarsh1900@gmail.com](mailto\:singhutkarsh1900@gmail.com)
+- 📄 **Resume:** [View my updated resume](https://drive.google.com/drive/u/0/folders/1WuqiRAd9FFAwIfb7cY07ZNw3GPtLIQrh)
 
-- 📫 How to reach me **singhutkarsh1900@gmail.com**
+---
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/12sR0oDG-pYzfen8bVxgQ0TzxWTYkKSyX/view?usp=drive_link](https://drive.google.com/file/d/12sR0oDG-pYzfen8bVxgQ0TzxWTYkKSyX/view?usp=drive_link)
+### 🚀 Featured Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/utkarsh singh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="utkarsh singh" height="30" width="40" /></a>
-<a href="https://instagram.com/synghutkarsh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="synghutkarsh" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/synghutkarsh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="synghutkarsh" height="30" width="40" /></a>
-</p>
+| Project                                            | Description                                                                                       | Technologies                        |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| [Recall](https://github.com/Synghutkarsh19/recall) | AI-powered knowledge organizer that converts Instagram Reels into structured, reusable knowledge. | React Native, Expo, TypeScript      |
+| LegacyLens AI                                      | An AI-powered project focused on understanding and working with legacy codebases.                 | AI, Software Engineering            |
+| Chat Application                                   | Real-time messaging application built using the MERN stack.                                       | MongoDB, Express.js, React, Node.js |
+| Expense Tracker                                    | Application for managing and tracking personal expenses.                                          | Full-Stack Development              |
+| Movie Ticket Booking                               | Movie ticket booking application.                                                                 | Java, Web Development               |
+| Attendease                                         | Attendance management application.                                                                | Full-Stack Development              |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=synghutkarsh19&show_icons=true&locale=en&layout=compact" alt="synghutkarsh19" /></p>
+### 🛠️ Languages, Frameworks & Tools
+
+**Programming Languages**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,ts,html,css](https://skillicons.dev/icons?i=java,js,ts,html,css)" />
+\</p>
+
+**Frontend Development**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,redux,bootstrap,sass](https://skillicons.dev/icons?i=react,redux,bootstrap,sass)" /> \</p>
+
+**Backend Development & Databases**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase,kafka](https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase,kafka)" />
+\</p>
+
+**DevOps, Cloud & Infrastructure**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,gcp,github,linux,prometheus,grafana](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,gcp,github,linux,prometheus,grafana)" />
+\</p>
+
+**Tools & Technologies**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,selenium](https://skillicons.dev/icons?i=git,github,vscode,postman,selenium)" />
+\</p>
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=synghutkarsh19&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=synghutkarsh19\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=synghutkarsh19&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=synghutkarsh19\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=synghutkarsh19&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=synghutkarsh19\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+---
+
+### 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/utkarsh-singh-841815209/](https://linkedin.com/in/utkarsh-singh-841815209/)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/synghutkarsh](https://instagram.com/synghutkarsh)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="40" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.leetcode.com/synghutkarsh](https://www.leetcode.com/synghutkarsh)" target="\_blank">
+&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg)" width="40" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:singhutkarsh1900\@gmail.com">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="40" />
+&#x20; \</a>
+\</p>
+
+---
+
+⭐ *Always curious, always building, always learning.*
