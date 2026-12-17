@@ -16,7 +16,7 @@ I enjoy building scalable applications, automating development workflows, and ex
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
 | Project                                            | Description                                                                                       | Technologies                        |
 | -------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ----------------------------------- |
@@ -29,63 +29,63 @@ I enjoy building scalable applications, automating development workflows, and ex
 
 ---
 
-### 🛠️ Languages, Frameworks & Tools
+## 🛠️ Tech Stack & Tools
 
-**Programming Languages**
+### 👨‍💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,ts,html,css](https://skillicons.dev/icons?i=java,js,ts,html,css)" />
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=java,js,ts,html,css\&theme=dark)" />
 \</p>
 
-**Frontend Development**
+### 🎨 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,redux,bootstrap,sass](https://skillicons.dev/icons?i=react,redux,bootstrap,sass)" /> \</p>
-
-**Backend Development & Databases**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase,kafka](https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase,kafka)" />
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,redux,bootstrap,sass&theme=dark](https://skillicons.dev/icons?i=react,redux,bootstrap,sass\&theme=dark)" />
 \</p>
 
-**DevOps, Cloud & Infrastructure**
+### ⚙️ Backend Development & Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,gcp,github,linux,prometheus,grafana](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,gcp,github,linux,prometheus,grafana)" />
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase,kafka&theme=dark](https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase,kafka\&theme=dark)" />
 \</p>
 
-**Tools & Technologies**
+### ☁️ DevOps, Cloud & Infrastructure
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,selenium](https://skillicons.dev/icons?i=git,github,vscode,postman,selenium)" />
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,gcp,linux,prometheus,grafana&theme=dark](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,gcp,linux,prometheus,grafana\&theme=dark)" />
 \</p>
 
----
+### 🔧 Development Tools
 
-### 📊 GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=synghutkarsh19&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=synghutkarsh19\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=synghutkarsh19&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=synghutkarsh19\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=synghutkarsh19&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=synghutkarsh19\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
-
----
-
-### 🤝 Connect With Me
-
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/utkarsh-singh-841815209/](https://linkedin.com/in/utkarsh-singh-841815209/)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/synghutkarsh](https://instagram.com/synghutkarsh)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="40" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.leetcode.com/synghutkarsh](https://www.leetcode.com/synghutkarsh)" target="\_blank">
-&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg)" width="40" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:singhutkarsh1900\@gmail.com">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="40" />
-&#x20; \</a>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,selenium&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,selenium\&theme=dark)" />
 \</p>
 
 ---
 
-⭐ *Always curious, always building, always learning.*
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=synghutkarsh19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=synghutkarsh19\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=synghutkarsh19&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=synghutkarsh19\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=synghutkarsh19&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=synghutkarsh19\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="90%" src="[https://github-profile-trophy.vercel.app/?username=synghutkarsh19&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=synghutkarsh19\&theme=tokyonight\&no-frame=true\&no-bg=true\&row=1\&column=6)" alt="GitHub Trophies" />
+\</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/utkarsh-singh-841815209/](https://www.linkedin.com/in/utkarsh-singh-841815209/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/synghutkarsh](https://instagram.com/synghutkarsh)" target="\_blank">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://www.leetcode.com/synghutkarsh](https://www.leetcode.com/synghutkarsh)" target="\_blank">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="mailto\:singhutkarsh1900\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; ⭐ \<b>Always curious, always building, always learning.\</b>
+\</p>
