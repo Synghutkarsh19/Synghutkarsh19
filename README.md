@@ -32,7 +32,7 @@ I enjoy building scalable applications, automating development workflows, and ex
 ## 🛠️ Tech Stack & Tools
 
 ### 👨‍💻 Programming Languages
-
+<html>
 \<p align="center">
 &#x20; \<img src="[https://skillicons.dev/icons?i=java,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=java,js,ts,html,css\&theme=dark)" />
 \</p>
@@ -89,3 +89,4 @@ I enjoy building scalable applications, automating development workflows, and ex
 \<p align="center">
 &#x20; ⭐ \<b>Always curious, always building, always learning.\</b>
 \</p>
+</html>
